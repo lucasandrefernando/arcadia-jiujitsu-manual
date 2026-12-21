@@ -595,10 +595,10 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Passo a passo**
 
-1. Organize o contato com o parceiro e aproxime os troncos, conforme a demonstração.
-2. Mantenha o pé esquerdo de apoio e eleve a perna direita, preparando a entrada.
-3. Baixe a perna direita em direção à parte de trás da perna do parceiro, coordenando a ação com o tronco.
-4. Observe o pé de apoio, a perna de ação e a posição do pé do parceiro na vista de detalhe.
+1. Aproxime-se do parceiro e organize o contato entre os troncos e os braços, mantendo uma base estável. Controle o braço dele e conduza seu desequilíbrio para trás, como na demonstração. Esta imagem mostra a preparação: mantenha a proximidade antes de iniciar a entrada da perna.
+2. Firme o pé esquerdo no tatame e mantenha o controle do braço e a proximidade dos troncos. Eleve e estenda a perna direita à frente, junto ao parceiro, preparando a ação pela parte externa. Observe que o pé elevado pertence ao professor; o pé central no chão pertence ao aluno.
+3. A partir da posição anterior, baixe a perna direita para a região posterior da perna do parceiro, mantendo o apoio esquerdo e o controle superior. Continue conduzindo o desequilíbrio sem afastar os troncos. Na imagem, as pernas se sobrepõem; o aluno ainda não está deitado no tatame.
+4. Na vista ampliada, localize o pé de apoio do professor, sua perna de ação e o pé do aluno. Compare as marcações com o quadro anterior para reconhecer quais membros pertencem a cada pessoa. Observe a entrada pela parte externa antes de estudar a continuidade com o professor.
 5. Acompanhe a descida com controle, conforme a orientação do professor.
 
 **Confira:** Observe o equilíbrio e a posição da perna de apoio durante a entrada.
@@ -614,23 +614,25 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 <a id="item-17"></a>
 ### Item 17 · Queda 02 — Ouchi-gari
 
-**Estado:** Referência de estudo.
+**Estado:** Variante a conferir.
 
 **Objetivo:** Retirar um apoio por dentro após deslocar o peso para trás.
 
-**Posição inicial:** Pegada de manga e gola, parceiro com base aberta.
+**Posição inicial:** Em pé, mantendo as pegadas de manga e gola.
 
 **Passo a passo**
 
-1. Aproxime-se com passos curtos e mantenha o tronco ereto.
-2. Conduza o parceiro para trás, sobre a perna que será ceifada.
-3. Introduza a perna direita por dentro da base e contorne a perna esquerda dele.
-4. Faça uma ceifa circular baixa, retirando o apoio enquanto as mãos mantêm o desequilíbrio.
-5. Acompanhe a queda com controle e ajuste sua base para não cair sem direção sobre o parceiro.
+1. De frente para o parceiro, estabeleça uma base confortável e organize as pegadas de manga e gola. Distribua o peso entre os pés e flexione levemente os joelhos para ajustar a distância com equilíbrio. Mantenha os braços conectados e observe os pés do aluno. Aproxime-se para preparar a entrada, sem iniciar a ceifa ainda.
+2. Mantenha as pegadas de manga e gola e organize o equilíbrio sobre o pé esquerdo de apoio. Posicione o pé direito no tatame, próximo e por dentro da base do aluno, conforme a imagem aprovada. Nesta fase, a perna de ação ainda não está cruzada com a do parceiro: ela será conduzida por dentro no quadro seguinte.
+3. Mantendo o pé esquerdo de apoio e as pegadas, conduza a perna direita entre as pernas do aluno. Aproxime-a pelo lado interno da perna esquerda dele e execute a ceifa, acompanhando o desequilíbrio para o canto posterior esquerdo do parceiro. A imagem mostra a ação em andamento, antes da chegada ao chão.
+4. Use a ampliação para distinguir o pé esquerdo de apoio do professor, sua perna direita de ceifa e a perna esquerda do aluno. Compare essas posições com o quadro anterior: a perna do professor entra por dentro da base, e o apoio permanece no tatame. As marcações ajudam a localizar cada contato.
+5. Acompanhe a descida com controle, conforme a demonstração do professor.
 
-**Confira:** Pé e tronco trabalham juntos; a ceifa passa atrás da perna.
+**Confira:** Organize o apoio antes da entrada e coordene a ceifa com o controle do parceiro.
 
-**Evite:** Tentar levantar a perna com o joelho ou afastar o próprio quadril.
+**Evite:** Cruzamento prematuro das pernas ou perda das pegadas durante a preparação.
+
+**Variante e revisão:** As imagens mostram a preparação e a ceifa antes da aterrissagem. Confira a execução e a conclusão com o professor.
 
 **Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
 
@@ -647,11 +649,10 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Passo a passo**
 
-1. Puxe o parceiro para a frente e entre girando, sem largar a manga.
-2. Passe o outro braço ao redor da cintura e aproxime os quadris.
-3. Complete o giro com os pés entre ou à frente dos pés dele, flexionando os joelhos.
-4. Estenda as pernas de modo controlado e gire o tronco para conduzi-lo sobre o quadril.
-5. Mantenha a manga e acompanhe a queda lateralmente, oferecendo espaço para o amortecimento.
+1. De frente para o parceiro, estabeleça uma base estável e segure a manga direita dele com a mão esquerda. Com a outra mão, organize a pegada na gola. Conduza o parceiro para a frente, mantendo-o próximo e preparando espaço para girar. Neste quadro, os dois ainda estão em pé, antes da entrada do quadril.
+2. Mantendo a manga direita do parceiro com a mão esquerda, gire à frente dele e aproxime as costas do seu tronco. Passe o braço direito ao redor da cintura, por trás do corpo do parceiro. Flexione os joelhos e encaixe o quadril baixo e próximo ao dele, com os dois pés apoiados. Nesta fase, o parceiro ainda toca o tatame.
+3. Com a cintura e a manga controladas, estenda as pernas de forma coordenada e conduza o parceiro sobre o quadril. Mantenha os pés apoiados e o corpo conectado ao dele enquanto os pés do parceiro saem do tatame. Observe que a ilustração mostra o carregamento: a projeção ainda não terminou.
+4. Continue o giro e conduza o parceiro até o tatame, acompanhando a descida. Mantenha a mão esquerda na manga direita dele e dê espaço para que ele amorteça com o braço livre, conforme a orientação do professor. O ângulo desta vista foi ajustado para mostrar a chegada e o amortecimento.
 
 **Confira:** O quadril entra próximo e abaixo do centro do parceiro; a força não vem da lombar.
 
@@ -672,11 +673,10 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Passo a passo**
 
-1. Traga o parceiro para a frente e retire o peso dos calcanhares.
-2. Mantenha a manga com a esquerda; solte a gola e introduza o braço direito sob a axila direita dele.
-3. Gire de costas para o parceiro e prenda o braço dele entre seu braço e ombro.
-4. Flexione as pernas, aproxime o quadril e continue o giro para a frente com controle.
-5. Conduza a queda pela manga e mantenha espaço para o parceiro rolar e amortecer.
+1. De frente para o parceiro, controle a manga direita dele com a mão esquerda e segure a gola esquerda com a mão direita. Mantenha os pés apoiados e conduza o parceiro para a frente, preparando o desequilíbrio. Os dois ainda estão de frente um para o outro: o giro e a elevação vêm depois.
+2. Mantendo a manga direita do parceiro com a mão esquerda, solte a gola e gire para colocar as costas à frente dele. Passe o braço direito por dentro, sob a axila direita do parceiro, e flexione-o envolvendo o mesmo braço cuja manga está controlada. Mantenha os joelhos flexionados e os dois pés apoiados; o parceiro ainda toca o tatame.
+3. Aproxime o parceiro das suas costas e conduza o movimento, mantendo a manga direita dele na mão esquerda e o encaixe por dentro com o braço direito. Com os dois pés apoiados, acompanhe o carregamento: os pés do parceiro saem do tatame enquanto o corpo dele passa pelas costas em direção ao ombro direito. A chegada ainda não aconteceu.
+4. Acompanhe a chegada do parceiro ao tatame mantendo a mão esquerda na manga direita dele. Permaneça em pé e dê espaço para o amortecimento com o braço esquerdo livre, conforme a progressão orientada pelo professor. A imagem mostra a recepção após a projeção; a perspectiva foi ajustada para destacar os braços e a pegada.
 
 **Confira:** A axila fica conectada ao seu ombro e o corpo gira como uma unidade.
 
@@ -697,11 +697,10 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Passo a passo**
 
-1. Conduza um passo curto e observe o pé que está chegando ao tatame.
-2. Mantenha sua base móvel para acompanhar o ritmo.
-3. Encoste a planta do pé na lateral do pé que ainda está leve.
-4. Varra baixo, no sentido do deslocamento, enquanto as mãos orientam o tronco na direção oposta.
-5. Acompanhe a queda e recupere a base sem cruzar as pernas.
+1. De frente para o parceiro, organize as pegadas de manga e gola e mantenha uma base equilibrada. Na sequência de referência, acompanhe a condução com um passo curto e baixo do parceiro, preparando a entrada. A imagem mostra a posição inicial, antes de os pés se tocarem.
+2. Mantenha as pegadas e organize a base sobre a perna de apoio. Aproxime a sola do outro pé da região baixa do pé ou tornozelo do parceiro, acompanhando o passo dele. A imagem mostra o primeiro contato: o parceiro ainda está em pé, e a varrida deve permanecer baixa.
+3. Continue a varrida baixa no pé direito do parceiro enquanto conduz sua manga direita para baixo com a mão esquerda e acompanha a ação pela lapela. O parceiro perde a base e começa a descer; seu braço livre se prepara para o amortecimento. Mantenha o próprio pé de apoio no tatame e acompanhe a queda com equilíbrio.
+4. Após a chegada do parceiro ao tatame, permaneça em pé e mantenha o controle da manga, deixando espaço para o amortecimento com o braço livre. Nesta referência, o professor segura a manga direita do parceiro com a mão direita. As imagens não mostram a transição entre as pegadas; confira essa passagem com o professor.
 
 **Confira:** A varrida acontece antes de o apoio ficar completamente carregado.
 
@@ -722,11 +721,10 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Passo a passo**
 
-1. Desequilibre o parceiro para a frente mantendo a manga.
-2. Entre girando e envolva a região posterior dos ombros junto à cabeça, sem torcer o pescoço.
-3. Coloque o quadril atravessado à frente do parceiro e flexione a base.
-4. Conduza o tronco em arco sobre o quadril, combinando pernas e rotação.
-5. Mantenha o controle da manga e acompanhe a chegada ao solo.
+1. De frente para o parceiro, estabeleça as pegadas de manga e lapela e mantenha uma base confortável. Com a mão esquerda, controle a manga direita dele; a mão direita participa da pegada inicial na lapela. Conduza o centro do parceiro para a frente, sem antecipar o giro ou levantar suas pernas.
+2. Mantendo a manga direita do parceiro com a mão esquerda, gire e aproxime profundamente seu quadril do corpo dele. Passe o braço direito pela região posterior da nuca, sem pressionar a garganta ou torcer o pescoço. Flexione os joelhos e mantenha os dois pés apoiados; nesta etapa, os pés do parceiro ainda tocam o tatame.
+3. Com os dois pés apoiados, conduza a rotação do tronco e dos braços em conjunto com o quadril encaixado. O parceiro perde a base e suas pernas saem do tatame, permanecendo o corpo conectado ao seu quadril. Continue controlando a manga direita com a mão esquerda e conduzindo pela região posterior da nuca, sem puxar a cabeça isoladamente.
+4. Acompanhe a chegada do parceiro, libere a região da nuca e permaneça em pé, com a base recomposta. Mantenha a mão esquerda na manga direita dele e deixe espaço para o amortecimento com o braço esquerdo livre. A vista mais frontal destaca o controle e a posição de recepção após a queda.
 
 **Confira:** O quadril suporta a projeção; o braço superior guia o corpo.
 
@@ -747,11 +745,10 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Passo a passo**
 
-1. Entre girando e abra espaço para colocar seu corpo ao lado da trajetória de queda.
-2. Apoie o pé de sustentação com estabilidade.
-3. Estenda a outra perna transversalmente à frente da base do parceiro, sem bloquear com o joelho rígido.
-4. Continue puxando a manga e conduzindo a gola em arco, girando o tronco.
-5. Permita a passagem do corpo sobre a barreira e acompanhe o amortecimento.
+1. De frente para o parceiro, mantenha uma base confortável e organize as pegadas: a mão esquerda controla a manga direita e a direita segura a lapela esquerda. Conduza o parceiro para seu canto anterior direito, preparando o desequilíbrio. Neste momento, ambos ainda estão em pé, antes do giro e da entrada da perna.
+2. Mantenha a manga e a lapela controladas enquanto gira para a sua esquerda. Posicione o pé direito à frente e por fora do pé direito do parceiro, com a perna passando baixa junto ao tornozelo dele. Flexione o joelho esquerdo e conserve os dois pés no tatame; o parceiro ainda está apoiado e não foi projetado.
+3. Continue a condução com as pegadas e o giro do corpo, mantendo os dois pés apoiados e a perna posicionada baixa. O parceiro perde a base e seus pés saem do tatame enquanto ele gira e começa a descer. A mão esquerda do professor conserva o controle da manga direita; não é uma projeção carregada sobre o quadril.
+4. Acompanhe a chegada do parceiro e permaneça em pé com a base estabilizada. Mantenha a mão esquerda na manga direita dele e dê espaço para o amortecimento com o braço esquerdo livre. Na posição ilustrada, a lapela já foi liberada e a outra mão do professor está junto ao corpo.
 
 **Confira:** O parceiro cai pela ação coordenada das mãos e do corpo, sem carga lateral no seu joelho.
 
@@ -4093,6 +4090,7 @@ A redação não equivale à aprovação técnica da academia. Os itens abaixo t
 - **Item 62 — Facial para frente:** A sequência ilustrada segue as figuras 86 a 89 fornecidas pelo usuário; a progressão e os apoios devem ser conferidos com o professor.
 - **Item 92 — Facial para trás:** As três posições seguem a referência visual fornecida pelo usuário; o quarto quadro compara as posições de forma esquemática. A distância e a ordem dos apoios devem ser conferidas com o professor.
 - **Item 16 — Osoto-gari:** As imagens mostram a preparação e a entrada, sem ilustrar a queda concluída. As pegadas e a conclusão devem ser conferidas com o professor.
+- **Item 17 — Ouchi-gari:** As imagens mostram a preparação e a ceifa antes da aterrissagem. Confira a execução e a conclusão com o professor.
 - **Item 11 — Salto em rolamento (mortal):** Variante assistida do caderno anterior; a montagem dos apoios deve ser demonstrada presencialmente.
 - **Item 102 — Trocar pé com a mão:** Lacuna de execução: não foi localizada referência suficiente para escrever um passo a passo fiel. Os passos acima são de documentação, não uma técnica inventada.
 - **Item 97 — Sobre o cotovelo:** A conferir: caminho da mão, pé de entrada e posição final. A fonte local documenta a família de pegada, não a demonstração completa da Arcadia.
