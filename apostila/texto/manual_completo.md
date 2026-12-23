@@ -341,7 +341,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Variante e revisão:** A conferir com o professor: a trajetória exata do giro. A imagem de chegada com joelhos flexionados e pés apoiados foi aprovada visualmente pelo usuário; a conferência técnica permanece pendente.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -368,7 +368,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Variante e revisão:** A conferir: ordem dos apoios e trajetória frontal da variante local. As silhuetas do último quadro ilustram a continuidade da subida.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -393,7 +393,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Evite:** Cair com o corpo rígido ou deixar as pernas estendidas após o amortecimento.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -418,7 +418,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Evite:** Forçar uma cambalhota diretamente sobre a cervical ou tentar subir com os pés cruzados.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -445,7 +445,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Variante e revisão:** O exemplo textual da revisão 03 usa entrada pelo ombro direito e chegada ao quadril esquerdo; confira os lados da variante com o professor. A imagem final foi reaproveitada do item 33 por escolha do usuário.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -470,7 +470,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Evite:** Chegar com ambos os pés longe do quadril ou empurrar o chão com o pescoço.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Ritchie Yip / InFighting · BJJ Basics: How to Roll Over Your Shoulder](https://www.infighting.ca/bjj-basics-how-to-roll-over-your-shoulder/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -495,7 +495,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Evite:** Desabar de grande altura, apoiar o cotovelo ou deixar a cabeça tocar o tatame.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -524,7 +524,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Para conferir com o professor:** a sequência ilustrada inclui uma preparação em pé antes da base em cócoras, conforme a referência visual fornecida. A execução e os apoios da variante continuam sujeitos à conferência.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -550,7 +550,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Variante e revisão:** A sequência ilustrada segue as figuras 86 a 89 fornecidas pelo usuário; a progressão e os apoios devem ser conferidos com o professor.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -576,7 +576,7 @@ Distinga o trajeto do giro da posição final: estático encerra no solo; dinâm
 
 **Variante e revisão:** As três posições seguem a referência visual fornecida pelo usuário; o quarto quadro compara as posições de forma esquemática. A distância e a ordem dos apoios devem ser conferidas com o professor.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -607,7 +607,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Variante e revisão:** As imagens mostram a preparação e a entrada, sem ilustrar a queda concluída. As pegadas e a conclusão devem ser conferidas com o professor.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -634,7 +634,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Variante e revisão:** As imagens mostram a preparação e a ceifa antes da aterrissagem. Confira a execução e a conclusão com o professor.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -658,7 +658,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Tentar levantar com as costas curvadas ou deixar um espaço entre os quadris.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -682,7 +682,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Entrar longe, torcer apenas o braço ou projetar sem desequilíbrio.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -706,7 +706,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Bater na canela ou tentar arrancar um pé já firmemente plantado.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -730,7 +730,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Puxar somente a cabeça ou usar o pescoço como alavanca isolada.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -754,14 +754,14 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Usar a perna como obstáculo alto ou ficar com o joelho travado sob o peso dele.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
 <a id="item-65"></a>
 ### Item 65 · Queda 08 — Harai-goshi
 
-**Estado:** Referência de estudo.
+**Estado:** Variante a conferir.
 
 **Objetivo:** Combinar entrada de quadril e varrida da perna externa.
 
@@ -779,7 +779,9 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Chutar antes de entrar ou inclinar o tronco deixando o quadril distante.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Variante e revisão:** Os quatro quadros foram aprovados visualmente pelo usuário. A pegada, os apoios e a variante da avaliação aguardam conferência do professor.
+
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Kodokan / Federação Internacional de Judô · Harai-goshi — demonstração técnica](https://judo.ijf.org/techniques/Harai-goshi). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -804,7 +806,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Chutar o joelho ou empurrar o parceiro diretamente contra a perna travada.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -831,7 +833,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Variante e revisão:** Treinar a projeção apenas com professor e parceiro preparado para amortecer.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -856,7 +858,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Evite:** Tentar chutar o pé à distância ou permanecer inclinado sem base.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -883,7 +885,7 @@ Estude desequilíbrio, entrada e condução da queda nessa ordem. As instruçõe
 
 **Variante e revisão:** Kuchiki-taoshi é estudado aqui como pegada de uma perna. Não é uma afirmação de permissão em qualquer regulamento.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -912,7 +914,7 @@ Compare largura, altura do quadril e pé avançado. As posturas foram preservada
 
 **Evite:** Prender a respiração, elevar os ombros ou confundir sentido com cumprimento.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -937,7 +939,7 @@ Compare largura, altura do quadril e pé avançado. As posturas foram preservada
 
 **Evite:** Abrir demais os pés ou baixar o quadril como no cavaleiro.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -962,7 +964,7 @@ Compare largura, altura do quadril e pé avançado. As posturas foram preservada
 
 **Evite:** Alinhar ambos os pés em uma única linha ou inclinar todo o peso para a frente.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -987,7 +989,7 @@ Compare largura, altura do quadril e pé avançado. As posturas foram preservada
 
 **Evite:** Cruzar os pés ou girar o tronco sem necessidade.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1012,7 +1014,7 @@ Compare largura, altura do quadril e pé avançado. As posturas foram preservada
 
 **Evite:** Fechar os joelhos para dentro ou baixar além da capacidade de manter os pés apoiados.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1037,7 +1039,7 @@ Compare largura, altura do quadril e pé avançado. As posturas foram preservada
 
 **Evite:** Levantar o quadril ao dar o passo ou deixar o joelho cair para dentro.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1062,7 +1064,7 @@ Compare largura, altura do quadril e pé avançado. As posturas foram preservada
 
 **Evite:** Cruzar os pés ou deslocar todo o peso para o joelho dianteiro.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1091,7 +1093,7 @@ Primeiro domine o rolamento ou a prancha de chegada. Os obstáculos da edição 
 
 **Evite:** Buscar altura antes de dominar o rolamento ou receber com braços rígidos.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 04 — Saltos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 04 — Saltos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1118,7 +1120,7 @@ Primeiro domine o rolamento ou a prancha de chegada. Os obstáculos da edição 
 
 **Variante e revisão:** O parceiro como obstáculo pertence à demonstração anterior; a progressão começa com material apropriado.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 04 — Saltos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 04 — Saltos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1143,7 +1145,7 @@ Primeiro domine o rolamento ou a prancha de chegada. Os obstáculos da edição 
 
 **Evite:** Confundir distância com altura ou tentar superar uma marca incompatível com a recepção.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 04 — Saltos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 04 — Saltos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1170,7 +1172,7 @@ Primeiro domine o rolamento ou a prancha de chegada. Os obstáculos da edição 
 
 **Variante e revisão:** Variante assistida do caderno anterior; a montagem dos apoios deve ser demonstrada presencialmente.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 04 — Saltos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 04 — Saltos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1195,7 +1197,7 @@ Primeiro domine o rolamento ou a prancha de chegada. Os obstáculos da edição 
 
 **Evite:** Aumentar altura e distância ao mesmo tempo sem progressão ou apoiar sobre o parceiro.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 04 — Saltos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 04 — Saltos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1220,7 +1222,7 @@ Primeiro domine o rolamento ou a prancha de chegada. Os obstáculos da edição 
 
 **Evite:** Deixar o rosto ou abdômen bater, ou confundir a chegada com um rolamento.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 04 — Saltos, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 04 — Saltos, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1249,7 +1251,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Confundir com vela sobre a cervical ou afastar demais os pés.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [Jean Feijó · Ponte de ombro — referência a 0:50](https://www.youtube.com/watch?v=sDFPzXkA-Js&t=50s). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Jean Feijó · Ponte de ombro — referência a 0:50](https://www.youtube.com/watch?v=sDFPzXkA-Js&t=50s). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1274,7 +1276,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Girar só os joelhos ou elevar demais o tronco durante a troca.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [Bellingham BJJ · Troca de quadril deitada — referência a 0:12](https://www.youtube.com/watch?v=G4HsKd0WtLc&t=12s). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Bellingham BJJ · Troca de quadril deitada — referência a 0:12](https://www.youtube.com/watch?v=G4HsKd0WtLc&t=12s). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1299,7 +1301,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Fazer apenas uma ponte vertical ou deslizar os pés em vez do quadril.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [Stephan Kesting / Grapplearts · Ultimate Guide to Developing BJJ Hip Movement](https://www.grapplearts.com/ultimate-guide-developing-bjj-hip-movement-shrimping/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Stephan Kesting / Grapplearts · Ultimate Guide to Developing BJJ Hip Movement](https://www.grapplearts.com/ultimate-guide-developing-bjj-hip-movement-shrimping/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1324,7 +1326,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Empurrar com os dois pés ou mover apenas os ombros.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [Stephan Kesting / Grapplearts · Ultimate Guide to Developing BJJ Hip Movement](https://www.grapplearts.com/ultimate-guide-developing-bjj-hip-movement-shrimping/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Stephan Kesting / Grapplearts · Ultimate Guide to Developing BJJ Hip Movement](https://www.grapplearts.com/ultimate-guide-developing-bjj-hip-movement-shrimping/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1349,7 +1351,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Trocar inadvertidamente para a variação do item 67 ou torcer o joelho apoiado.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [Ritchie Yip / InFighting · BJJ Basics: Shrimping](https://www.infighting.ca/bjj-basics-shrimping/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Ritchie Yip / InFighting · BJJ Basics: Shrimping](https://www.infighting.ca/bjj-basics-shrimping/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1374,7 +1376,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Girar o peito antes de abrir espaço ou deixar um pé preso sob o outro joelho.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [BJJ Nerd Academy · Fuga de quadril para quatro apoios — 0:44](https://www.youtube.com/watch?v=DB7okBsjoUE&t=44s). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [BJJ Nerd Academy · Fuga de quadril para quatro apoios — 0:44](https://www.youtube.com/watch?v=DB7okBsjoUE&t=44s). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1399,7 +1401,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Executar a passagem por baixo ou torcer um joelho preso no tatame.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [BJJ Equipment · BJJ Solo Drills — Supine Heisting](https://bjjequipment.com/bjj-solo-drills/#5_Supine_Heisting). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [BJJ Equipment · BJJ Solo Drills — Supine Heisting](https://bjjequipment.com/bjj-solo-drills/#5_Supine_Heisting). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1424,7 +1426,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Evite:** Empurrar com a cabeça ou perder o controle ao deixar o quadril cair.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição); [Jaime da Luz Jr. · Virada para quatro apoios — 1:15](https://www.youtube.com/watch?v=Prr-4mpdzcw&t=75s). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Jaime da Luz Jr. · Virada para quatro apoios — 1:15](https://www.youtube.com/watch?v=Prr-4mpdzcw&t=75s). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1451,7 +1453,7 @@ Observe qual pé empurra, qual perna fica livre e para onde a bacia se desloca. 
 
 **Variante e revisão:** Lacuna de execução: não foi localizada referência suficiente para escrever um passo a passo fiel. Os passos acima são de documentação, não uma técnica inventada.
 
-**Fontes e alcance:** [Documentação fornecida · Índice oficial — revisão 02](../../indice_jiujitsu_revisao_02.pdf); Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Índice oficial — revisão 02](../../indice_jiujitsu_revisao_02.pdf); [Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1482,7 +1484,7 @@ Os nomes diferenciam o braço por cima e o braço por dentro. A demonstração l
 
 **Variante e revisão:** A conferir: caminho da mão, pé de entrada e posição final. A fonte local documenta a família de pegada, não a demonstração completa da Arcadia.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 06 — Cinturagens, versão anterior (fonte local arquivada; não incluída nesta edição). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 06 — Cinturagens, versão anterior](../historico/index-ilustrado-2026-12-14.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1509,7 +1511,7 @@ Os nomes diferenciam o braço por cima e o braço por dentro. A demonstração l
 
 **Variante e revisão:** A conferir: se a avaliação pede esgrima contínua, encaixe parado ou entrada vinculada a uma queda.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 06 — Cinturagens, versão anterior (fonte local arquivada; não incluída nesta edição); [Jaime C. da Luz Jr. · Esgrima no jiu-jitsu](https://muitomaisacaojiujitsu.com.br/2019/10/esgrima-no-jiu-jitsu.html). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 06 — Cinturagens, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Jaime C. da Luz Jr. · Esgrima no jiu-jitsu](https://muitomaisacaojiujitsu.com.br/2019/10/esgrima-no-jiu-jitsu.html). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1540,7 +1542,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Variante e revisão:** Conferir na aula a altura exata da cabeça e a pegada do braço.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Kesa gatame](https://judo.ijf.org/techniques/kesa-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Kesa gatame](https://judo.ijf.org/techniques/kesa-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1567,7 +1569,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Variante e revisão:** A distinção cabeça alta/baixa pertence ao programa local; a IJF descreve a família básica.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Kesa gatame](https://judo.ijf.org/techniques/kesa-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Kesa gatame](https://judo.ijf.org/techniques/kesa-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1594,7 +1596,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Variante e revisão:** A conferir: pegadas da forma local; a referência IJF apresenta uma configuração específica de braços.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Yoko shiho gatame](https://judo.ijf.org/techniques/yoko-shiho-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Yoko shiho gatame](https://judo.ijf.org/techniques/yoko-shiho-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1621,7 +1623,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Variante e revisão:** Comparar com o item 9; confirmar os pontos de pegada adotados na avaliação.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Yoko shiho gatame](https://judo.ijf.org/techniques/yoko-shiho-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Yoko shiho gatame](https://judo.ijf.org/techniques/yoko-shiho-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1648,7 +1650,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Variante e revisão:** A conferir: distância dos joelhos e pegada usadas pela academia.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Kami shiho gatame](https://judo.ijf.org/techniques/kami-shiho-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Kami shiho gatame](https://judo.ijf.org/techniques/kami-shiho-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1675,7 +1677,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Variante e revisão:** Grafia original preservada no título; a referência usa Kami-shiho-gatame.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Kami shiho gatame](https://judo.ijf.org/techniques/kami-shiho-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Kami shiho gatame](https://judo.ijf.org/techniques/kami-shiho-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1700,7 +1702,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Evite:** Virar de costas e soltar os braços do parceiro ao mesmo tempo.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Ushiro kesa gatame](https://judo.ijf.org/techniques/ushiro-kesa-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Ushiro kesa gatame](https://judo.ijf.org/techniques/ushiro-kesa-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1725,7 +1727,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Evite:** Subir demais sem controle ou deixar os pés acessíveis para serem presos.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Tate shiho gatame](https://judo.ijf.org/techniques/tate-shiho-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Tate shiho gatame](https://judo.ijf.org/techniques/tate-shiho-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1750,7 +1752,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Evite:** Transformar a demonstração de posição em compressão intensa do pescoço.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Kata gatame](https://judo.ijf.org/techniques/kata-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Kata gatame](https://judo.ijf.org/techniques/kata-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1777,7 +1779,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Variante e revisão:** Kuzure inclui mais de uma modificação. Confirmar se esta é a variante exigida.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [International Judo Federation (IJF) · Kuzure kesa gatame](https://judo.ijf.org/techniques/Kuzure-kesa-gatame). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [International Judo Federation (IJF) · Kuzure kesa gatame](https://judo.ijf.org/techniques/Kuzure-kesa-gatame). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -1802,7 +1804,7 @@ O judô fornece a nomenclatura das famílias de imobilização. Cabeça alta/bai
 
 **Evite:** Apoiar todo o peso de modo abrupto ou aproximar demais o pé externo.
 
-**Fontes e alcance:** Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição); [Stephan Kesting / Grapplearts · Damn the Stats, Train Knee Mount!](https://www.grapplearts.com/damn-the-stats-train-knee-mount/). Consulte os limites no catálogo de fontes.
+**Fontes e alcance:** [Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html); [Stephan Kesting / Grapplearts · Damn the Stats, Train Knee Mount!](https://www.grapplearts.com/damn-the-stats-train-knee-mount/). Consulte os limites no catálogo de fontes.
 
 ---
 
@@ -4091,6 +4093,7 @@ A redação não equivale à aprovação técnica da academia. Os itens abaixo t
 - **Item 92 — Facial para trás:** As três posições seguem a referência visual fornecida pelo usuário; o quarto quadro compara as posições de forma esquemática. A distância e a ordem dos apoios devem ser conferidas com o professor.
 - **Item 16 — Osoto-gari:** As imagens mostram a preparação e a entrada, sem ilustrar a queda concluída. As pegadas e a conclusão devem ser conferidas com o professor.
 - **Item 17 — Ouchi-gari:** As imagens mostram a preparação e a ceifa antes da aterrissagem. Confira a execução e a conclusão com o professor.
+- **Item 65 — Harai-goshi:** Os quatro quadros foram aprovados visualmente pelo usuário. A pegada, os apoios e a variante da avaliação aguardam conferência do professor.
 - **Item 11 — Salto em rolamento (mortal):** Variante assistida do caderno anterior; a montagem dos apoios deve ser demonstrada presencialmente.
 - **Item 102 — Trocar pé com a mão:** Lacuna de execução: não foi localizada referência suficiente para escrever um passo a passo fiel. Os passos acima são de documentação, não uma técnica inventada.
 - **Item 97 — Sobre o cotovelo:** A conferir: caminho da mão, pé de entrada e posição final. A fonte local documenta a família de pegada, não a demonstração completa da Arcadia.
@@ -4172,45 +4175,51 @@ Consulta: 14/12/2026. Os registros distinguem textos lidos, referências herdada
 
 **Consulta:** Arquivo local lido. **Uso:** Identificação dos 139 itens, nomes e códigos. O índice não constitui uma demonstração de execução.
 
+### IJF_HARAI — Harai-goshi — demonstração técnica
+
+[Kodokan / Federação Internacional de Judô · Harai-goshi — demonstração técnica](https://judo.ijf.org/techniques/Harai-goshi)
+
+**Consulta:** Demonstração pública consultada. **Uso:** O segundo vídeo mostra a entrada, a varredura e a chegada. A variante da avaliação de jiu-jitsu e as ilustrações precisam ser conferidas pelo professor.
+
 ### LOCAL01 — Caderno 01 — Rolamentos, versão anterior
 
-Documentação fornecida · Caderno 01 — Rolamentos, versão anterior (fonte local arquivada; não incluída nesta edição)
+[Documentação fornecida · Caderno 01 — Rolamentos, versão anterior](../historico/index-ilustrado-2026-12-14.html)
 
 **Consulta:** Arquivo local lido; original preservado. **Uso:** Texto e registros de revisão herdados da versão anterior. Mantidas as ressalvas sobre variantes ainda não demonstradas.
 
 ### LOCAL02 — Caderno 02 — Quedas, versão anterior
 
-Documentação fornecida · Caderno 02 — Quedas, versão anterior (fonte local arquivada; não incluída nesta edição)
+[Documentação fornecida · Caderno 02 — Quedas, versão anterior](../historico/index-ilustrado-2026-12-14.html)
 
 **Consulta:** Arquivo local lido; original preservado. **Uso:** Texto e registros de revisão herdados da versão anterior. Mantidas as ressalvas sobre variantes ainda não demonstradas.
 
 ### LOCAL03 — Caderno 03 — Posturas, versão anterior
 
-Documentação fornecida · Caderno 03 — Posturas, versão anterior (fonte local arquivada; não incluída nesta edição)
+[Documentação fornecida · Caderno 03 — Posturas, versão anterior](../historico/index-ilustrado-2026-12-14.html)
 
 **Consulta:** Arquivo local lido; original preservado. **Uso:** Texto e registros de revisão herdados da versão anterior. Mantidas as ressalvas sobre variantes ainda não demonstradas.
 
 ### LOCAL04 — Caderno 04 — Saltos, versão anterior
 
-Documentação fornecida · Caderno 04 — Saltos, versão anterior (fonte local arquivada; não incluída nesta edição)
+[Documentação fornecida · Caderno 04 — Saltos, versão anterior](../historico/index-ilustrado-2026-12-14.html)
 
 **Consulta:** Arquivo local lido; original preservado. **Uso:** Texto e registros de revisão herdados da versão anterior. Mantidas as ressalvas sobre variantes ainda não demonstradas.
 
 ### LOCAL05 — Caderno 05 — Movimentos de solo, versão anterior
 
-Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior (fonte local arquivada; não incluída nesta edição)
+[Documentação fornecida · Caderno 05 — Movimentos de solo, versão anterior](../historico/index-ilustrado-2026-12-14.html)
 
 **Consulta:** Arquivo local lido; original preservado. **Uso:** Texto e registros de revisão herdados da versão anterior. Mantidas as ressalvas sobre variantes ainda não demonstradas.
 
 ### LOCAL06 — Caderno 06 — Cinturagens, versão anterior
 
-Documentação fornecida · Caderno 06 — Cinturagens, versão anterior (fonte local arquivada; não incluída nesta edição)
+[Documentação fornecida · Caderno 06 — Cinturagens, versão anterior](../historico/index-ilustrado-2026-12-14.html)
 
 **Consulta:** Arquivo local lido; original preservado. **Uso:** Texto e registros de revisão herdados da versão anterior. Mantidas as ressalvas sobre variantes ainda não demonstradas.
 
 ### LOCAL07 — Caderno 07 — Imobilizações, versão anterior
 
-Documentação fornecida · Caderno 07 — Imobilizações, versão anterior (fonte local arquivada; não incluída nesta edição)
+[Documentação fornecida · Caderno 07 — Imobilizações, versão anterior](../historico/index-ilustrado-2026-12-14.html)
 
 **Consulta:** Arquivo local lido; original preservado. **Uso:** Texto e registros de revisão herdados da versão anterior. Mantidas as ressalvas sobre variantes ainda não demonstradas.
 
